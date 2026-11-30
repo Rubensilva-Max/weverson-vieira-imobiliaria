@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090909">
+<meta name="description" content="Weverson Vieira — imóveis e negócios. Encontre seu próximo endereço.">
+<title>Weverson Vieira | Imóveis & Negócios</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="intro" id="intro">
+ <video id="introVideo" autoplay muted playsinline preload="auto"><source src="assets/intro-3d.mp4" type="video/mp4"></video><div class="intro-shade"></div>
+ <div class="intro-brand"><span class="monogram">WV</span><small>IMÓVEIS & NEGÓCIOS</small><h1>Weverson Vieira</h1><i></i><p>O próximo capítulo começa em um novo endereço.</p></div>
+ <button id="skipIntro">Pular abertura ↗</button>
+</div>
+<header class="header">
+ <a class="brand" href="#inicio"><span class="monogram">WV</span><span><b>WEVERSON VIEIRA</b><small>IMÓVEIS & NEGÓCIOS</small></span></a>
+ <button class="hamb" id="hamb" aria-label="Abrir menu">☰</button>
+ <nav id="nav"><a href="#inicio">Início</a><a href="#imoveis">Imóveis</a><a href="#sobre">Sobre</a><a href="#avaliacoes">Avaliações</a><a class="navbtn" href="#contato">Fale conosco ↗</a></nav>
+</header>
+<main>
+<section class="hero" id="inicio">
+ <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/imagens/hero-poster.jpg"><source src="assets/hero-3d.mp4" type="video/mp4"></video><div class="hero-shade"></div>
+ <div class="hero-copy"><small class="eyebrow">✦ &nbsp; SEU PRÓXIMO ENDEREÇO</small><h2>Mais que um imóvel.<br><em>Um novo começo.</em></h2><p>Conectamos pessoas a lugares que fazem sentido para suas histórias, planos e conquistas.</p><div class="actions"><a class="goldbtn" href="#imoveis">Explorar oportunidades ↗</a><a class="simplelink" href="#contato">Converse com um especialista →</a></div></div>
+ <div class="hero-foot"><span>EXPERIÊNCIA IMOBILIÁRIA</span><span>01 / 03</span></div>
+</section>
+<section class="search" id="busca"><div><small class="eyebrow">ENCONTRE SEU LUGAR</small><h3>O que você está procurando?</h3></div>
+<form id="searchForm"><label>Tipo de imóvel<select id="type"><option>Todos os tipos</option><option>Casa</option><option>Apartamento</option><option>Terreno</option><option>Comercial</option></select></label><label>Finalidade<select id="purpose"><option>Comprar ou alugar</option><option>Comprar</option><option>Alugar</option></select></label><label>Localização<input id="place" placeholder="Cidade ou bairro"></label><button class="goldbtn">Buscar ↗</button></form>
+<p class="search-note">Conte o que procura e nossa equipe poderá orientar sua busca.</p></section>
+<section class="section" id="imoveis"><div class="section-head"><div><small class="eyebrow">OPORTUNIDADES</small><h2>Encontre o imóvel<br><em>que combina com você.</em></h2></div><p>Uma boa escolha começa com uma conversa. Consulte as oportunidades disponíveis e receba atendimento personalizado.</p></div>
+<div class="tiles"><a class="tile tile1" href="#contato" data-type="Casa"><small>01 · PARA VIVER</small><div><h3>Casas</h3><p>Espaço para sua próxima história</p></div><b>↗</b></a><a class="tile tile2" href="#contato" data-type="Apartamento"><small>02 · PARA CONQUISTAR</small><div><h3>Apartamentos</h3><p>Praticidade em cada detalhe</p></div><b>↗</b></a><a class="tile tile3" href="#contato" data-type="Terreno"><small>03 · PARA CONSTRUIR</small><div><h3>Terrenos</h3><p>O começo de grandes projetos</p></div><b>↗</b></a></div>
+<div class="notice">✦ &nbsp; Catálogo demonstrativo: imóveis reais, fotos, valores e disponibilidade serão inseridos após validação com a imobiliária.</div></section>
+<section class="about" id="sobre"><div class="about-art"><span>WV</span><small>CONFIANÇA EM CADA NEGOCIAÇÃO</small><b>SEU PRÓXIMO CAPÍTULO</b></div><div><small class="eyebrow">SOBRE A IMOBILIÁRIA</small><h2>Negócios feitos com<br><em>olhar para pessoas.</em></h2><p>Comprar, vender ou alugar um imóvel é uma decisão importante. Nosso compromisso é oferecer orientação próxima, transparência e atenção em cada etapa.</p><p>Conte à nossa equipe o que você procura. Vamos conversar sobre o melhor caminho para sua próxima conquista.</p><a class="outlinebtn" href="#contato">Conheça nosso atendimento ↗</a></div></section>
+<section class="reviews" id="avaliacoes"><small class="eyebrow">RELACIONAMENTO E CONFIANÇA</small><h2>Uma boa experiência<br><em>merece ser compartilhada.</em></h2><p>Este espaço será preenchido com avaliações autênticas de clientes, mediante autorização.</p><div class="review"><span>“</span><div><b>Seu depoimento pode aparecer aqui.</b><small>Área reservada para avaliações reais e verificadas de clientes.</small></div><strong>★★★★★</strong></div></section>
+<section class="contact" id="contato"><div><small class="eyebrow">VAMOS CONVERSAR</small><h2>Seu próximo passo<br><em>começa aqui.</em></h2><p>Quer comprar, vender, alugar ou anunciar um imóvel? Envie uma mensagem e conte como podemos ajudar.</p><div class="details"><div><small>TELEFONE / WHATSAPP</small><b>Confirme o número de atendimento</b></div><div><small>LOCALIZAÇÃO</small><b>Campo Alegre — AL</b></div></div><a class="goldbtn" id="waMain" href="#">Falar pelo WhatsApp ↗</a></div>
+<form id="contactForm" class="contact-form"><small class="eyebrow">ATENDIMENTO PERSONALIZADO</small><h3>Como podemos ajudar?</h3><label>Seu nome<input id="name" required placeholder="Digite seu nome"></label><label>Estou interessado em<select id="interest"><option>Comprar um imóvel</option><option>Alugar um imóvel</option><option>Vender meu imóvel</option><option>Anunciar um imóvel</option><option>Outras informações</option></select></label><label>Mensagem<textarea id="message" rows="3" placeholder="Conte um pouco sobre o que procura"></textarea></label><button class="goldbtn">Enviar pelo WhatsApp ↗</button><small>Você será direcionado ao WhatsApp para concluir a conversa.</small></form></section>
+</main>
+<footer><a class="brand" href="#inicio"><span class="monogram">WV</span><span><b>WEVERSON VIEIRA</b><small>IMÓVEIS & NEGÓCIOS</small></span></a><span>© <span id="year"></span> Weverson Vieira · Site demonstrativo</span><a href="#inicio">Voltar ao topo ↑</a></footer>
+<a class="floatwa" id="waFloat" href="#" aria-label="WhatsApp">✆</a>
+<script src="script.js"></script></body></html>
